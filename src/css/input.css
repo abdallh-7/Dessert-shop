@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@font-face {
+  font-family: 'MyFont';
+  src: url('../fonts/src/fonts/static/RedHatText-Bold.ttf') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('../src/fonts/RedHatText-Italic-VariableFont_wght.ttf') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
